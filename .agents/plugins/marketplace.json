@@ -1,0 +1,20 @@
+{
+  "name": "mango-ai",
+  "interface": {
+    "displayName": "Mango od OG Soft"
+  },
+  "plugins": [
+    {
+      "name": "og-mango-customer",
+      "source": {
+        "source": "local",
+        "path": "./plugins/chatgpt/og-mango-customer"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

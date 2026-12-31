@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mango": {
+      "type": "http",
+      "url": "https://api.mango.cloud/mcp/mango"
+    }
+  }
+}

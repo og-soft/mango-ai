@@ -1,0 +1,14 @@
+{
+  "name": "mango-ai",
+  "description": "Mango od OG Soft pro Claude — systém pro poskytovatele internetu (CRM, ERP, billing). Dotazy a hlášení chyb: support@mango.cloud.",
+  "owner": {
+    "name": "OG Soft s.r.o.",
+    "email": "support@mango.cloud"
+  },
+  "plugins": [
+    {
+      "name": "og-mango-customer",
+      "source": "./plugins/claude/og-mango-customer"
+    }
+  ]
+}

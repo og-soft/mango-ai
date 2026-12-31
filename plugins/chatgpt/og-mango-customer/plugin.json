@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "og-mango-customer",
+  "version": "0.5.0",
+  "description": "Dovednosti pro práci se systémem Mango od OG Soft (CRM, ERP a billing pro poskytovatele internetu). Připojení k serveru Mango přidává správce pracovního prostoru. Dotazy a hlášení chyb: support@mango.cloud.",
+  "author": {
+    "name": "OG Soft s.r.o.",
+    "email": "support@mango.cloud",
+    "url": "https://www.mango.cloud"
+  },
+  "license": "UNLICENSED",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mango od OG Soft",
+        "shortDescription": "CRM a billing Mango pro poskytovatele internetu",
+        "longDescription": "Dovednosti pro práci se systémem Mango od OG Soft (CRM, ERP a billing pro poskytovatele internetu): tikety, karta zákazníka, služby, objednávky, billing a síť. Zápis do Mango jen po potvrzení. Připojení k serveru Mango přidává správce pracovního prostoru. Dotazy a hlášení chyb: support@mango.cloud.",
+        "developerName": "OG Soft s.r.o.",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://www.mango.cloud",
+        "brandColor": "#FF8500",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/icon.png"
+      }
+    }
+  }
+}

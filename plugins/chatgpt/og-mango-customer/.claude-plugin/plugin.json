@@ -1,0 +1,13 @@
+{
+  "name": "og-mango-customer",
+  "displayName": "Mango od OG Soft",
+  "version": "0.5.0",
+  "description": "Systém Mango od OG Soft (CRM, ERP a billing pro poskytovatele internetu) pro zákazníky s vlastní lokací: připojení vlastním účtem v Mango, obecný klient (ověření účtu, volba lokace, katalog nástrojů, pasti, recepty) a postupy pro tikety, kartu zákazníka, služby, objednávky, sklad a expedici, billing, síť a monitoring. Výchozí odpovědi jen z identifikátorů, osobní údaje jen na výslovný pokyn, zápis do Mango jen po potvrzení. Dotazy a hlášení chyb: support@mango.cloud.",
+  "author": {
+    "name": "OG Soft s.r.o.",
+    "email": "support@mango.cloud",
+    "url": "https://www.mango.cloud"
+  },
+  "license": "UNLICENSED",
+  "keywords": ["mango", "mcp", "isp", "tikety", "zakaznici", "billing"]
+}
